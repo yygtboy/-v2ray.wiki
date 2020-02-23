@@ -12,6 +12,7 @@
 ### v2ray的网址需要与宝塔添加的网址一样，TLS自动配置选择N（不能自动配置TLS）  
 ### 使用 Nginx 实现 TLS
 * 在网站的配置里面增加一个server 
+
 [详细内容](https://github.com/yygtboy/-v2ray/blob/master/%E5%AE%9D%E5%A1%94%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
 ### 放行v2ray端口
 ## [233详细说明](https://233v2.com/post/3/)
